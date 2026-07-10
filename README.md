@@ -125,6 +125,9 @@ collector; the collector (not this server) owns any Cloud Trace / vendor couplin
 
 ## Architecture
 
+See the [system context and dispatch flow](docs/architecture/system-context.md)
+for the component boundaries and external interactions.
+
 The dispatch logic lives once in `dispatch_mcp.core.Dispatcher`; the MCP server
 in `dispatch_mcp.mcp_server` is a thin wrapper that serialises structured
 results to JSON and maps expected failures to `ToolError`. All process execution
